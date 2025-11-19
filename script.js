@@ -95,13 +95,13 @@
         const projects = [
             {
                 title: "Simon Says Games",
-                image: "./simon.png",
+                image: "./Simon.png",
                 description: "A simple React-based Score Keeper app to track scores, wickets, and comments in real-time with a dynamic UI. Perfect for learning React fundamentals.",
                 link: "https://pandit123167.github.io/Simon-Says-Games/"
             },
             {
                 title: "BeatBox",
-                image: "./BeatBox.png",
+                image: "./Beatbox.png",
                 description: "A Beatbox app built with React that lets users  play songs.",
                 link: "https://pandit123167.github.io/Beatbox/"
             },
